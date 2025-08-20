@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | News homepage</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      :root {
+        --Softorange: hsl(35, 77%, 62%);
+        --Softred: hsl(5, 85%, 63%);
+        --Offwhite: hsl(36, 100%, 99%);
+        --Grayishblue: hsl(233, 8%, 79%);
+        --Darkgrayishblue: hsl(236, 13%, 42%);
+        --Verydarkblue: hsl(240, 100%, 5%);
+      }
+      @import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+      body {
+        font-family: "Inter", sans-serif;
+      }
+    </style>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <nav class="max-w-[1200px] mx-auto px-[20px]">
+      <div>
+        <div class="flex justify-between items-center py-3">
+          <!-- Logo -->
+          <div>
+            <a href="#"> <img src="./assets/images/logo.svg" alt="Logo" /></a>
+          </div>
+
+          <!-- Links -->
+          <div class="hidden md:flex gap-10">
+            <a
+              href="#"
+              class="text-[var(--Darkgrayishblue)] hover:text-[var(--Softorange)]"
+              >Home</a
+            >
+            <a
+              href="#"
+              class="text-[var(--Darkgrayishblue)] hover:text-[var(--Softorange)]"
+              >New</a
+            >
+            <a
+              href="#"
+              class="text-[var(--Darkgrayishblue)] hover:text-[var(--Softorange)]"
+              >Popular</a
+            >
+            <a
+              href="#"
+              class="text-[var(--Darkgrayishblue)] hover:text-[var(--Softorange)]"
+              >Trending</a
+            >
+            <a
+              href="#"
+              class="text-[var(--Darkgrayishblue)] hover:text-[var(--Softorange)]"
+              >Categories</a
+            >
+          </div>
+          <button id="menu-btn" class="md:hidden focus:outline-none">
+            <img src="assets//images/icon-menu.svg" alt="" />
+          </button>
+        </div>
+      </div>
+
+      <!-- Overlay -->
+      <div id="overlay" class="hidden fixed inset-0 bg-transparent bg-opacity-50 z-40"></div>
+
+      <!-- Mobile Sidebar Menu -->
+      <div id="mobile-menu" class="fixed top-0 right-0 h-full w-64 bg-white shadow-lg transform translate-x-full transition-transform duration-300 z-50 md:hidden">
+        <div class="flex justify-end p-5">
+          <button id="close-btn">
+            <img src="assets/images/icon-menu-close.svg" alt="close" />
+          </button>
+        </div>
+        <div class="flex flex-col gap-6 p-5">
+          <a href="#" class="text-[var(--Darkgrayishblue)] hover:text-[var(--Softred)]">Home</a>
+          <a href="#" class="text-[var(--Darkgrayishblue)] hover:text-[var(--Softred)]">New</a>
+          <a href="#" class="text-[var(--Darkgrayishblue)] hover:text-[var(--Softred)]">Popular</a>
+          <a href="#" class="text-[var(--Darkgrayishblue)] hover:text-[var(--Softred)]">Trending</a>
+          <a href="#" class="text-[var(--Darkgrayishblue)] hover:text-[var(--Softred)]">Categories</a>
+        </div>
+        </div>
+    </nav>
+
+    <main class="max-w-[1200px] mx-auto px-[20px] my-9">
+      <div class="flex flex-col md:flex-row gap-8">
+        <!-- first half -->
+        <div class="flex flex-col">
+          <img src="./assets/images/image-web-3-desktop.jpg" alt="" />
+          <div class="mt-5 flex justify-between flex-col md:flex-row">
+            <h1 class="text-6xl font-semibold md:w-[40%]">
+              The Bright Future of Web 3.0?
+            </h1>
+
+            <!-- text and button -->
+            <div class="md:w-[50%] mt-5 md:mt-0">
+              <p class="text-[var(--Darkgrayishblue)] font-medium text-lg">
+                We dive into the next evolution of the web that claims to put
+                the power of the platforms back into the hands of the people.But
+                is it really fulfilling its promise?
+              </p>
+
+              <button
+                class="bg-[var(--Softred)] h-13 w-40 mt-8 uppercase font-bold tracking-widest hover:bg-black text-white cursor-pointer"
+              >
+                Read More
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- second half-->
+        <div class="border bg-black w-full">
+          <div class="px-[30px] mt-10">
+            <h2 class="text-[var(--Softorange)] font-bold text-5xl">New</h2>
+            <!-- h4, paragraphs and hr line -->
+            <h4
+              class="text-white font-semibold pt-8 hover:text-[var(--Softorange)] cursor-pointer"
+            >
+              Hydrogen VS Electric Cars
+            </h4>
+            <p class="text-[var(--Darkgrayishblue)] py-1">
+              Will hydrogen-fueled cars ever catch up to EVs?
+            </p>
+            <hr class="border border-[var(--Darkgrayishblue)] my-6" />
+
+            <h4
+              class="text-white font-semibold pt-4 hover:text-[var(--Softorange)] cursor-pointer"
+            >
+              The Downsides of AI Artistry
+            </h4>
+            <p class="text-[var(--Darkgrayishblue)] py-1">
+              What are the possible adverse effects of on-demand AI image
+              generation?
+            </p>
+            <hr class="border border-[var(--Darkgrayishblue)] my-4" />
+
+            <h4
+              class="text-white font-semibold pt-4 hover:text-[var(--Softorange)] cursor-pointer"
+            >
+              Is VC Funding Drying Up?
+            </h4>
+            <p class="text-[var(--Darkgrayishblue)] pt-1 pb-4">
+              Private funding by VC firms is down 50% YOY. We take a look at
+              what that means.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex my-[80px] flex-col md:flex-row gap-8">
+        <!-- Reviving Retro PCs -->
+        <div class="flex gap-6">
+          <!-- image -->
+          <div class="">
+            <img
+              src="./assets/images/image-retro-pcs.jpg"
+              class="w-full h-auto"
+              alt="retro pics"
+            />
+          </div>
+
+          <!-- text -->
+          <div class="w-[50%] flex flex-col">
+            <h1 class="text-[var(--Softred)] font-bold text-4xl pb-2">01</h1>
+            <h4
+              class="font-extrabold text-xl pb-2 hover:text-[var(--Softred)] cursor-pointer"
+            >
+              Reviving Retro PCs
+            </h4>
+            <p class="text-[var(--Darkgrayishblue)] font-medium">
+              What happens when old PCs are given modern upgrades?
+            </p>
+          </div>
+        </div>
+
+        <!--  Top 10 Laptops of 2022 -->
+        <div class="flex gap-6">
+          <!-- image -->
+          <div class="">
+            <img
+              src="./assets/images/image-top-laptops.jpg"
+              class="w-full h-auto"
+              alt="retro pics"
+            />
+          </div>
+
+          <!-- text -->
+          <div class="w-[50%] flex flex-col">
+            <h1 class="text-[var(--Softred)] font-bold text-4xl pb-2">02</h1>
+            <h4
+              class="font-extrabold text-xl pb-2 hover:text-[var(--Softred)] cursor-pointer"
+            >
+              Top 10 Laptops of 2022
+            </h4>
+            <p class="text-[var(--Darkgrayishblue)] font-medium">
+              Our best picks for various needs and budgets.
+            </p>
+          </div>
+        </div>
+
+        <!--   The Growth of Gaming -->
+        <div class="flex gap-6">
+          <!-- image -->
+          <div class="">
+            <img
+              src="./assets/images/image-gaming-growth.jpg"
+              class="w-full h-auto"
+              alt="retro pics"
+            />
+          </div>
+
+          <!-- text -->
+          <div class="w-[50%] flex flex-col">
+            <h1 class="text-[var(--Softred)] font-bold text-4xl pb-2">03</h1>
+            <h4
+              class="font-extrabold text-xl pb-2 hover:text-[var(--Softred)] cursor-pointer"
+            >
+              The Growth of Gaming
+            </h4>
+            <p class="text-[var(--Darkgrayishblue)] font-medium">
+              How the pandemic has sparked fresh opportunities.
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script>
+            const menuBtn = document.getElementById("menu-btn");
+      const closeBtn = document.getElementById("close-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const overlay = document.getElementById("overlay");
+
+      // Open sidebar
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.remove("translate-x-full");
+        overlay.classList.remove("hidden");
+      });
+
+      // Close sidebar
+      closeBtn.addEventListener("click", () => {
+        mobileMenu.classList.add("translate-x-full");
+        overlay.classList.add("hidden");
+      });
+
+      // Close when clicking overlay
+      overlay.addEventListener("click", () => {
+        mobileMenu.classList.add("translate-x-full");
+        overlay.classList.add("hidden");
+      });
+    </script>
+  </body>
+</html>
